@@ -5,7 +5,7 @@
   <img width="800" src="./figs/framework.jpg">
 </p>
 
-*Overall architecture of the proposed FEPMNet. This network comprises a shallow feature extraction layer, a series of cascaded matching-guided interaction blocks (CMGIBs) and an upsampler module. CMGIB consists of patch division, a frequency-guided patch similarity retrieval (FPSR), three attention structures and a \(3\times 3\) convolutional layer.*
+*Overall architecture of the proposed FEPMNet. This network comprises a shallow feature extraction layer, a series of cascaded matching-guided interaction blocks (CMGIBs) and an upsampler module. CMGIB consists of patch division, a frequency-guided patch similarity retrieval (FPSR), three attention structures and a 3*3 convolutional layer.*
 
 ## 🔧 Requirements and Installation
 > - Python 3.8, PyTorch >= 1.11
