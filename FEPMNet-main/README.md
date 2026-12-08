@@ -78,16 +78,6 @@ python basicsr/test.py -opt options/test/test_FEPMNet_x4.yml
 ```
 - Output reconstruction results will be saved in `./results/` directory.
 
-## Citation
-If you find this work useful for your research, please cite our paper:
-```
-@article{liufepmet2026,
-  title={Frequency-Enhanced Patch Matching Network for efficient Infrared Image Super-Resolution},
-  author={Zepeng Liu, Guliaisarehan Maisaidi, Yizong Wang, Xin Zhang},
-  journal={PLOS One},
-  year={2026}
-}
- ```
 Please also cite related datasets and BasicSR toolbox as mentioned in the manuscript.
 
 ## License
