@@ -83,8 +83,8 @@ If you find this work useful for your research, please cite our paper:
 ```
 @article{liufepmet2026,
   title={Frequency-Enhanced Patch Matching Network for efficient Infrared Image Super-Resolution},
-  author={Zepeng Liu, Guliaisarehan Maisaidi, Yizong Wang, Xin Zhang, Guodong Zhang, Ruimin Qi},
-  journal={Entropy},
+  author={Zepeng Liu, Guliaisarehan Maisaidi, Yizong Wang, Xin Zhang},
+  journal={PLOS One},
   year={2026}
 }
  ```
